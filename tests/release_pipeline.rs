@@ -307,7 +307,7 @@ class Projector < Formula
       intel: "projector-cli-x86_64-unknown-linux-gnu.tar.xz"
     )
   )
-  url "https://github.com/LabLeaks/projector/releases/download/v{version}/#{{archive}}"
+  url "https://github.com/SourceRodeo/projector/releases/download/v{version}/#{{archive}}"
   sha256 on_system_conditional(
     macos: on_arch_conditional(
       arm: "{sha_macos_arm}",

@@ -18,11 +18,11 @@ if str(SCRIPT_DIR) not in sys.path:
 
 from release_tooling import normalize_tag, package_version, run_checked
 
-REPOSITORY = "LabLeaks/projector"
-TAP_REPOSITORY = "LabLeaks/homebrew-tap"
+REPOSITORY = "SourceRodeo/projector"
+TAP_REPOSITORY = "SourceRodeo/homebrew-tap"
 FORMULA_PATH = "Formula/projector.rb"
 FORMULA_DESC = "Private context sync and restore CLI"
-FORMULA_HOMEPAGE = "https://github.com/LabLeaks/projector"
+FORMULA_HOMEPAGE = "https://github.com/SourceRodeo/projector"
 
 
 def repo_root() -> Path:
@@ -90,7 +90,7 @@ class Projector < Formula
       intel: "projector-cli-x86_64-unknown-linux-gnu.tar.xz",
     ),
   )
-  url "https://github.com/LabLeaks/projector/releases/download/v{version}/#{{archive}}"
+  url "https://github.com/SourceRodeo/projector/releases/download/v{version}/#{{archive}}"
   sha256 on_system_conditional(
     macos: on_arch_conditional(
       arm: "{archive_sha('projector-cli-aarch64-apple-darwin.tar.xz')}",

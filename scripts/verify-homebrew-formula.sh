@@ -16,8 +16,8 @@ print(package_version(Path(".")))
 PY
 )"
 
-release_json="$(gh release view "v${version}" --repo LabLeaks/projector --json assets)"
-formula="$(gh api repos/LabLeaks/homebrew-tap/contents/Formula/projector.rb --jq .content | base64 --decode)"
+release_json="$(gh release view "v${version}" --repo SourceRodeo/projector --json assets)"
+formula="$(gh api repos/SourceRodeo/homebrew-tap/contents/Formula/projector.rb --jq .content | base64 --decode)"
 
 FORMULA_TEXT="$formula" python3 - "$version" "$release_json" <<'PY'
 import json
@@ -67,7 +67,7 @@ if 'bin.install "projector"' not in formula:
 for helper in ('on_system_conditional(', 'on_arch_conditional('):
     if helper not in formula:
         fail("formula is missing platform selection helper", helper)
-expected_url = f'https://github.com/LabLeaks/projector/releases/download/v{version}/#{{archive}}'
+expected_url = f'https://github.com/SourceRodeo/projector/releases/download/v{version}/#{{archive}}'
 if f'url "{expected_url}"' not in formula:
     fail("formula is missing templated release asset url", expected_url)
 

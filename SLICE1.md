@@ -2,7 +2,7 @@
 
 This document explains the first implementation slice in prose.
 
-The canonical product contract remains in [specs/](/Users/gk/work/lableaks/projects/projector/specs/root.rs) and the canonical architecture tree remains in `special modules`.
+The canonical product contract remains in [specs/](/Users/gk/work/sourcerodeo/projector/specs/root.rs) and the canonical architecture tree remains in `special modules`.
 
 ## Goal
 

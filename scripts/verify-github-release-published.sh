@@ -16,7 +16,7 @@ print(package_version(Path(".")))
 PY
 )"
 
-release_json="$(gh release view "v${version}" --repo LabLeaks/projector --json tagName,isDraft,isPrerelease,assets)"
+release_json="$(gh release view "v${version}" --repo SourceRodeo/projector --json tagName,isDraft,isPrerelease,assets)"
 
 python3 - "$version" "$release_json" <<'PY'
 import json

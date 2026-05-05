@@ -29,7 +29,7 @@ Local quality-gate tooling that audits release readiness without publishing arti
 
 ### `@area PROJECTOR.RUNTIME.BODY_SYNC`
 The body-sync layer now reconciles concurrent UTF-8 text edits through per-document `yrs` state instead of the old three-way-merge fallback.
-See [BODY_CRDT_DECISION.md](/Users/gk/work/lableaks/projects/projector/BODY_CRDT_DECISION.md) for the current package choice rationale.
+See [BODY_CRDT_DECISION.md](/Users/gk/work/sourcerodeo/projector/BODY_CRDT_DECISION.md) for the current package choice rationale.
 
 ## System shape
 
@@ -463,7 +463,7 @@ Recommended table families:
 - `document_body_snapshots`
 - `provenance_events`
 
-The detailed sketch lives in [STORAGE.md](/Users/gk/work/lableaks/projects/projector/STORAGE.md).
+The detailed sketch lives in [STORAGE.md](/Users/gk/work/sourcerodeo/projector/STORAGE.md).
 
 ### Snapshot and steady-state model
 

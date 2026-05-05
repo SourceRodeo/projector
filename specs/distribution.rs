@@ -24,5 +24,5 @@ Projector keeps a GitHub Actions release workflow in `.github/workflows/release.
 Projector keeps an in-repo release asset manifest that names the GitHub release assets and Homebrew-relevant projector CLI archives expected by its release verification tooling.
 
 @spec PROJECTOR.DISTRIBUTION.HOMEBREW.FORMULA_AUTOMATION
-Projector ships Homebrew tap update and verification automation for `Formula/projector.rb` in `LabLeaks/homebrew-tap`, scoped to the user-facing `projector` CLI binary rather than the remotely deployed projector-server binary.
+Projector ships Homebrew tap update and verification automation for `Formula/projector.rb` in `SourceRodeo/homebrew-tap`, scoped to the user-facing `projector` CLI binary rather than the remotely deployed projector-server binary.
 */

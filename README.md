@@ -62,7 +62,7 @@ my-app/
 
 Those files stay physically present in the repo so agents can read and edit them, but they do not need to become part of the normal product commit history.
 
-The canonical product contract lives under [specs/](/Users/gk/work/lableaks/projects/projector/specs/root.md) and should be inspected with `special specs`. Root docs remain framing and design context unless a claim is explicitly carried into the contract.
+The canonical product contract lives under [specs/](/Users/gk/work/sourcerodeo/projector/specs/root.md) and should be inspected with `special specs`. Root docs remain framing and design context unless a claim is explicitly carried into the contract.
 
 ## Product shape
 
@@ -96,17 +96,17 @@ It is not a general-purpose repo file sync system.
 
 ## Current design docs
 
-- [PRODUCT.md](/Users/gk/work/lableaks/projects/projector/PRODUCT.md)
-- [ARCHITECTURE.md](/Users/gk/work/lableaks/projects/projector/ARCHITECTURE.md)
-- [SLICE1.md](/Users/gk/work/lableaks/projects/projector/SLICE1.md)
-- [specs/](/Users/gk/work/lableaks/projects/projector/specs/root.rs)
+- [PRODUCT.md](/Users/gk/work/sourcerodeo/projector/PRODUCT.md)
+- [ARCHITECTURE.md](/Users/gk/work/sourcerodeo/projector/ARCHITECTURE.md)
+- [SLICE1.md](/Users/gk/work/sourcerodeo/projector/SLICE1.md)
+- [specs/](/Users/gk/work/sourcerodeo/projector/specs/root.rs)
 
 ## Install
 
 The intended local install surface for the current `0.2.3` release is the `projector` CLI:
 
 ```sh
-brew install LabLeaks/homebrew-tap/projector
+brew install sourcerodeo/tap/projector
 ```
 
 Versioned GitHub Releases also publish release archives for both:
@@ -122,7 +122,7 @@ In the normal BYO-server flow, users do not manually install `projector-server` 
 
 `projector` now carries its own local release wrapper and GitHub release automation.
 
-Release notes for the current public release live in [CHANGELOG.md](/Users/gk/work/lableaks/projects/projector/CHANGELOG.md).
+Release notes for the current public release live in [CHANGELOG.md](/Users/gk/work/sourcerodeo/projector/CHANGELOG.md).
 
 Run the local release wrapper with:
 
@@ -130,4 +130,4 @@ Run the local release wrapper with:
 python3 scripts/tag-release.py X.Y.Z
 ```
 
-The wrapper confirms the prerelease checklist, pushes `main`, pushes the release tag, waits for the GitHub Release assets to publish, then updates and verifies the Homebrew formula in `LabLeaks/homebrew-tap`.
+The wrapper confirms the prerelease checklist, pushes `main`, pushes the release tag, waits for the GitHub Release assets to publish, then updates and verifies the Homebrew formula in `SourceRodeo/homebrew-tap`.
